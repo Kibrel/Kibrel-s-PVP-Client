@@ -1,0 +1,14 @@
+{
+	"chatHistoryLength": "历史聊天长度",
+	"chatHistoryLength.tooltip": "设置历史聊天长度 <br>当设置为最大时无限 <br>亦影响原版聊天",
+	"chathud": "显示聊天",
+	"chathud.background.tooltip": "启用或禁用聊天背景 <br>亦影响原版聊天",
+	"lineSpacing": "行间距",
+	"rawMouseInput": "原始鼠标输入",
+	"rawMouseInput.tooltip": "试图减少鼠标移动时的计算",
+	"scrollbarColor": "Scrollbar 颜色",
+	"bedwars_resourceshud": "资源 HUD",
+	"noAnimDelay": "无动画延迟",
+	"damageTint": "低血量提示",
+	"threshold": "阈值"
+}

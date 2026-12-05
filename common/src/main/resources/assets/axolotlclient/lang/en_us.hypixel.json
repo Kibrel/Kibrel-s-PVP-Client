@@ -1,0 +1,4 @@
+{
+	"lobby_join": ".*\u00A7f \u00A76joined the lobby!( \u00A7a<\u00A7c<\u00A7b<)?",
+	"mysterybox_find": "✦ .* found a(n)? .*Mystery Box(.*)?!"
+}

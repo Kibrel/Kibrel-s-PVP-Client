@@ -1,0 +1,32 @@
+pluginManagement {
+	repositories {
+		maven {
+			name = 'Fabric'
+			url = 'https://maven.fabricmc.net/'
+		}
+		maven {
+			name = 'Quilt'
+			url = 'https://maven.quiltmc.org/repository/release/'
+		}
+		gradlePluginPortal()
+	}
+}
+
+boolean checkProp(String property) {
+
+	String value = getProperties().get("axolotlclient.modules." + property)
+	return !(value == null || value.isEmpty() || value == "false" || value == "f")
+}
+
+void optional(String project) {
+	if (checkProp(project) || checkProp("all")) {
+		System.out.println("Adding " + project)
+		include project
+	}
+}
+
+include 'common'
+
+System.out.println("Adding submodules..")
+
+optional '1.8.9'

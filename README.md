@@ -1,2 +1,63 @@
-# Kibrel-s-PVP-Client
+# Kibrel's PVP Client
+
 Kibrel's PVP Client for Minecraft 1.8.9/Legacy Fabric 0.20.1, based on AxolotlClient 3.0.6+1.8.9
+
+### Features
+
+- Custom Skies Implementation
+- Freelook (Disabled on some servers)
+- Nametag
+- Beacon Beams
+- Dynamic FOV
+- Low Fire / Low Shield
+- Hit Color
+- Damage Tint (Only works when Graphics: Fancy)
+- No Animation Delay
+- Screenshot Utils
+- Zoom
+- Various Hud Modules (port of [KronHUD](https://github.com/DarkKronicle/KronHUD), but with additions)
+  - including, but not limited to:
+    - Ping
+    - FPS
+    - CPS
+    - Armor
+    - Potions
+    - Keystrokes
+    - ToggleModifiers
+    - Server IP
+    - Icon
+    - Speed
+    - Scoreboard
+    - Crosshair
+    - Coordinates
+    - ActionBar
+    - BossBar
+    - Arrow
+    - Item Update
+    - Pack Display
+    - Real Time
+    - Reach
+    - Hotbar
+    - Memory
+    - PlayerCount
+    - Compass
+    - TPS (Ticks per second)
+    - Combo
+    - Player
+    - Chat
+- Hypixel Features
+  - AutoGG / GF / GLHF
+  - LevelHead
+  - Nick Hider
+  - Skyblock
+  - AutoTip
+  - AutoBoop
+- Custom Block Outlines
+- Time Changer
+- Fullbright
+- Motion Blur
+- TNT Time
+- Scrollable Tooltips
+- Particles
+- Discord RPC
+- Custom Badges
